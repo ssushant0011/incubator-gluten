@@ -70,7 +70,7 @@
     <scala.version>2.12.15</scala.version>
     <spark.major.version>3</spark.major.version>
     <sparkbundle.version>3.4</sparkbundle.version>
-    <spark.version>3.4.4</spark.version>
+    <spark.version>3.5.7</spark.version>
     <sparkshim.artifactId>spark-sql-columnar-shims-spark34</sparkshim.artifactId>
     <iceberg.version>1.5.0</iceberg.version>
     <delta.package.name>delta-core</delta.package.name>
@@ -98,7 +98,7 @@
     <!-- To build built-in backend c++ codes -->
     <scala.recompile.mode>all</scala.recompile.mode>
     <!-- For unit tests -->
-    <fasterxml.version>2.13.5</fasterxml.version>
+    <fasterxml.version>2.18.6</fasterxml.version>
     <junit.version>4.13.1</junit.version>
 
     <!-- Package name to use when relocating shaded classes -->
